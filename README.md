@@ -19,7 +19,6 @@ I'm an **iOS Developer with 4 years of professional experience**, passionate abo
 - 🔌 Experienced in REST API integration and real-time communication.
 - 🌱 Currently exploring Swift Concurrency and modern iOS development practices.
 - 💬 Ask me about Swift, SwiftUI, UIKit, BLE and iOS development.
-- 📫 Reach me at **jyotirmoypatra1@gmail.com**
 
 ---
 
